@@ -166,15 +166,9 @@ $result       = mysqli_query($koneksi, $query_tampil);
         <h2>BIDUT</h2>
         <ul>
             <li>
-                <a href="daftar.php">
+                <a href="dashboard.php">
                     <i class="fa-solid fa-house"></i>
                     <span class="link-text">Beranda</span>
-                </a>
-            </li>
-            <li>
-                <a href="#">
-                    <i class="fa-solid fa-clipboard-user"></i>
-                    <span class="link-text">Presensi</span>
                 </a>
             </li>
             <li>
@@ -184,10 +178,6 @@ $result       = mysqli_query($koneksi, $query_tampil);
                 </a>
             </li>
             <li>
-                <a href="#">
-                    <i class="fa-solid fa-right-from-bracket"></i>
-                    <span class="link-text">Logout</span>
-                </a>
             </li>
         </ul>
     </div>
